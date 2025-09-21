@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Lucu</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+      color: #222;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      padding: 20px;
+      font-size: 20px;
+      border-bottom: 5px dashed yellow;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background: yellow;
+      border: 3px solid #222;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    button:hover {
+      transform: rotate(10deg) scale(1.1);
+      background: orange;
+    }
+
+    .joke {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #ff006e;
+      animation: bounce 1s infinite;
+    }
+
+    footer {
+      background: #ff6f61;
+      color: white;
+      padding: 15px;
+      border-top: 5px dashed yellow;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>😂 Website Lucu 🤡</h1>
+    <p>Awas! Bisa bikin ketawa sendiri</p>
+  </header>
+
+  <main>
+    <h2>Selamat Datang, Sobat Ngakak! 🤪</h2>
+    <p>Klik tombol di bawah kalau berani 👇</p>
+    <button onclick="pesanLucu()">Klik Aku 😜</button>
+    <p id="output" class="joke"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Website Lucu - Jangan serius di sini ya 😅</p>
+  </footer>
+
+  <script>
+    function pesanLucu() {
+      const jokes = [
+        "Kenapa komputer kedinginan? Karena banyak jendela (Windows) terbuka! 🥶",
+        "Keyboard kalau capek biasanya ngapain? Ya, istirahat di Enter-tainment! 🎶",
+        "Mouse kalau hilang jadi apa? Jadi 'Miaw' 🐭➡️🐱",
+        "Kenapa programmer jarang keluar rumah? Karena takut kena 'bug' nyamuk! 🦟",
+        "HTML kalau marah bilang apa? <H1>AKU KECEWA!!!</H1> 😡"
+      ];
+
+      const randomJoke = jokes[Math.floor(Math.random() * jokes.length)];
+      document.getElementById("output").innerHTML = randomJoke;
+    }
+  </script>
+</body>
+</html>
